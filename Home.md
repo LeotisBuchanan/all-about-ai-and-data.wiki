@@ -6,3 +6,11 @@ Welcome to the all-about-ai-and-data wiki!
 ### altair-viz
 Altair is a declarative statistical visualization library for Python, based on Vega and Vega-Lite.
 Altair offers a powerful and concise visualization grammar that enables you to build a wide range of statistical       visualizations quickly. Here is an example of using the Altair API to quickly visualize a dataset with an interactive scatter plot: see [github repo](https://altair-viz.github.io)
+
+
+
+### Quick, Draw! Kaggle Competition Starter Pack v2
+
+The code in this repo is all you need to make a first submission to the Quick, Draw! Kaggle Competition. It uses the FastAi library.For additional information please refer to the discussion thread on Kaggle forums.
+I provide instructions on how to run the code below
+https://github.com/radekosmulski/quickdraw
