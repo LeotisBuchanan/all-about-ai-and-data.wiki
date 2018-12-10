@@ -14,3 +14,16 @@ Altair offers a powerful and concise visualization grammar that enables you to b
 The code in this repo is all you need to make a first submission to the Quick, Draw! Kaggle Competition. It uses the FastAi library.For additional information please refer to the discussion thread on Kaggle forums.
 I provide instructions on how to run the code below
 https://github.com/radekosmulski/quickdraw
+
+### Papers
+
+### Videos
+
+Neurips 2018
+https://videos.videoken.com/index.php/videoscategory/neurips-2018/
+
+Ubuntu - https://www.ubuntu.com/engage/ai-ml-ubuntu?utm_source=google+&utm_medium=social&utm_campaign=FY19_Cloud_K8_WBN_AIML
+
+### Training
+
+Fast.ai 
