@@ -1,5 +1,12 @@
 Welcome to the all-about-ai-and-data wiki!
 
+### Data Preparation 
+
+#### Snorkel: A System for Fast Training Data Creation
+Snorkel is a system for rapidly creating, modeling, and managing training data. 
+https://hazyresearch.github.io/snorkel
+
+
 ## Data Visualization Libraries
 
 
