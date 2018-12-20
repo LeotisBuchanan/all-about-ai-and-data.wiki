@@ -39,6 +39,16 @@ The code in this repo is all you need to make a first submission to the Quick, D
 I provide instructions on how to run the code below
 https://github.com/radekosmulski/quickdraw
 
+# Learning 
+
+## courses
+1. https://deeplearning.mit.edu/
+This page is a collection of MIT courses and lectures on deep learning, deep reinforcement learning, autonomous vehicles, and artificial intelligence taught by Lex Fridman
+
+2. fast.ai
+Learn how to build state of the art models without needing graduate-level math—but also without dumbing anything down. Oh one other thing... it's totally free! And there's a whole community of thousands of other learners ready to help you with your journey—just head over to forums.fast.ai if you need any help, or just want to chat to other deep learning learners. ``
+[fast ai](https://www.fast.ai)
+
 ### Papers
 
 ### Videos
