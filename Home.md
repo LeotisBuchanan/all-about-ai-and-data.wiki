@@ -1,4 +1,13 @@
 Welcome to the all-about-ai-and-data wiki!
+AI/ML devops
+
+### Deep automation in machine learning
+We need to do more than automate model building with autoML; we need to automate tasks at every stage of the data pipeline. 
+[Link to article](https://www.oreilly.com/ideas/deep-automation-in-machine-learning?utm_medium=social&utm_source=twitter.com&utm_campaign=awareness&utm_content=radar+content)
+
+### Building tools for enterprise data science
+As the use of machine learning becomes more widespread, we need tools that will allow data scientists to scale so they can tackle many more problems and help many more people. We need automation tools for the many stages involved in data science, including data preparation, feature engineering, model selection and hyperparameter tuning, as well as monitoring. 
+[Link to article](https://www.oreilly.com/ideas/building-tools-for-enterprise-data-science)
 
 ## Tools 
 
