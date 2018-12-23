@@ -23,6 +23,22 @@ CatBoost is a fast, scalable, high performance gradient boosting on decision tre
 repo:https://github.com/catboost/catboost
 
 ## NLP 
+
+### Stanford CoreNLP – Natural language software
+About
+Stanford CoreNLP provides a set of human language technology tools. It can give the base forms of words, their parts of speech, whether they are names of companies, people, etc., normalize dates, times, and numeric quantities, mark up the structure of sentences in terms of phrases and syntactic dependencies, indicate which noun phrases refer to the same entities, indicate sentiment, extract particular or open-class relations between entity mentions, get the quotes people said, etc.
+
+Choose Stanford CoreNLP if you need:
+
+    An integrated NLP toolkit with a broad range of grammatical analysis tools
+    A fast, robust annotator for arbitrary texts, widely used in production
+    A modern, regularly updated package, with the overall highest quality text analytics
+    Support for a number of major (human) languages
+    Available APIs for most major modern programming languages
+    Ability to run as a simple web service
+
+[github repo](https://stanfordnlp.github.io/CoreNLP/)
+
 ### PyText
 PyText is a deep-learning based NLP modeling framework built on PyTorch. PyText addresses the often-conflicting requirements of enabling rapid experimentation and of serving models at scale. It achieves this by providing simple and extensible interfaces and abstractions for model components, and by using PyTorch’s capabilities of exporting models for inference via the optimized Caffe2 execution engine. We are using PyText in Facebook to iterate quickly on new modeling ideas and then seamlessly ship them at scale.
 see [github repo](https://github.com/facebookresearch/pytext)
