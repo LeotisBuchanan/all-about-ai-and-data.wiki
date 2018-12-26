@@ -9,7 +9,13 @@ We need to do more than automate model building with autoML; we need to automate
 As the use of machine learning becomes more widespread, we need tools that will allow data scientists to scale so they can tackle many more problems and help many more people. We need automation tools for the many stages involved in data science, including data preparation, feature engineering, model selection and hyperparameter tuning, as well as monitoring. 
 [Link to article](https://www.oreilly.com/ideas/building-tools-for-enterprise-data-science)
 
-## Tools 
+## Tools
+
+## AI devops
+
+### inference-tensorrt
+
+https://devblogs.nvidia.com/speed-up-inference-tensorrt/?utm_campaign=artificial_intelligence_organic_tensorrt_122619&utm_medium=twitter&utm_source=onnx 
 
 ### Privacy 
 Privacy Preserving Deep Learning with PyTorch & PySyft
