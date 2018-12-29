@@ -11,6 +11,30 @@ As the use of machine learning becomes more widespread, we need tools that will 
 
 ## Tools
 
+## Knowledge Graphs 
+
+
+### Tutorials: 
+1. https://kgtutorial.github.io/[tutorial](https://kgtutorial.github.io/)
+2. https://neo4j.com/blog/knowledge-graphs-path-to-enterprise-ai/
+### Tools
+https://neo4j.com/
+
+### conceptnet
+What is ConceptNet?
+ConceptNet is a freely-available semantic network, designed to help computers understand the meanings of words that people use.
+http://conceptnet.io/
+paper: http://lrec-conf.org/proceedings/lrec2012/pdf/1072_Paper.pdf
+
+### Deep dive
+What does DeepDive do?
+
+DeepDive is a system to extract value from dark data. Like dark matter, dark data is the great mass of data buried in text, tables, figures, and images, which lacks structure and so is essentially unprocessable by existing software. DeepDive helps bring dark data to light by creating structured data (SQL tables) from unstructured information (text documents) and integrating such data with an existing structured database. DeepDive is used to extract sophisticated relationships between entities and make inferences about facts involving those entities. DeepDive helps one process a wide variety of dark data and put the results into a database. With the data in a database, one can use a variety of standard tools that consume structured data; e.g., visualization tools like Tableau or analytics tools like Excel.
+
+### Yago
+https://datahub.io/collections/yago
+YAGO3 is a huge semantic knowledge base, derived from Wikipedia WordNet and GeoNames. Currently, YAGO3 has knowledge of more than 10 million entities (like persons, organizations, cities, etc.) and contains more than 120 million facts about these entities.
+
 ## AI devops
 
 ### inference-tensorrt
