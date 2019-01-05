@@ -1,6 +1,10 @@
 Welcome to the all-about-ai-and-data wiki!
 AI/ML devops
 
+## Speech Recognition
+Project DeepSpeech is an open source Speech-To-Text engine, using a model trained by machine learning techniques, based on Baidu's Deep Speech research paper. Project DeepSpeech uses Google's TensorFlow project to make the implementation easier.
+[github repo](https://github.com/mozilla/DeepSpeech)
+
 ### Deep automation in machine learning
 We need to do more than automate model building with autoML; we need to automate tasks at every stage of the data pipeline. 
 [Link to article](https://www.oreilly.com/ideas/deep-automation-in-machine-learning?utm_medium=social&utm_source=twitter.com&utm_campaign=awareness&utm_content=radar+content)
